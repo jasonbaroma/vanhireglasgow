@@ -1,0 +1,1372 @@
+⚠ Port 3000 is in use by process 436488, using available port 3002 instead.
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\jason\Desktop\Deployment\V0 deployment\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\pnpm-lock.yaml
+
+SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    [2m[at Object.<anonymous> (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\CachedInputFileSystem.js:634:26)][0m
+    [2m[at CacheBackend.provideSync (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\CachedInputFileSystem.js:348:67)][0m
+    [2m[at SyncAsyncFileSystemDecorator.readJson (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\SyncAsyncFileSystemDecorator.js:197:29)][0m
+    [2m[at C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\DescriptionFileUtils.js:125:26][0m
+    [2m[at next (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\forEachBail.js:35:3)][0m
+    [2m[at forEachBail (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\forEachBail.js:49:9)][0m
+    [2m[at findDescriptionFile (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\DescriptionFileUtils.js:91:3)][0m
+    [2m[at C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\DescriptionFileUtils.js:188:12][0m
+    [2m[at C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\enhanced-resolve\lib\forEachBail.js:39:13][0m
+⨯ ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m     [32m"name"[0m:  [32m"vehiclehiretemplate-2"[0m,
+  [90m3 |[0m     [32m"version"[0m:  [32m"0.1.0"[0m,
+  [90m4 |[0m     [32m"private"[0m:  [36mtrue[0m,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1
+
+
+
+./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component]
+
+
+[browser] Uncaught Error: ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./templates/vehiclehiretemplate-2/package.json:1:1)
+    at <unknown> (Error: (./templates/vehiclehiretemplate-2/package.json:1:1)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+⨯ ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m     [32m"name"[0m:  [32m"vehiclehiretemplate-2"[0m,
+  [90m3 |[0m     [32m"version"[0m:  [32m"0.1.0"[0m,
+  [90m4 |[0m     [32m"private"[0m:  [36mtrue[0m,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1
+
+
+
+./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component]
+
+
+[browser] Uncaught Error: ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./templates/vehiclehiretemplate-2/package.json:1:1)
+    at <unknown> (Error: (./templates/vehiclehiretemplate-2/package.json:1:1)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/package.json:1:1
+Error parsing package.json file
+> 1 | ﻿{
+    | ^
+  2 |     "name":  "vehiclehiretemplate-2",
+  3 |     "version":  "0.1.0",
+  4 |     "private":  true,
+
+package.json is not parseable: invalid JSON: expected value at line 1 column 1 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+[browser] ./templates/vehiclehiretemplate-2/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\app\globals.css:1:1: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\package.json (directory description file): SyntaxError: Unexpected token '﻿', "﻿{
+    "n"... is not valid JSON
+    [at Input.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\jason\Desktop\Deployment\V0 deployment\templates\vehiclehiretemplate-2\node_modules\@tailwindcss\postcss\dist\index.js:10:6913)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/templates/vehiclehiretemplate-2/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./templates/vehiclehiretemplate-2/app/globals.css [Client Component Browser]
+    ./templates/vehiclehiretemplate-2/app/layout.tsx [Server Component] 
+    at handleErrors (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)
+    at processMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2834:28)
+    at <unknown> (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2679:13)
+    at WebSocket.handleMessage (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2324:17) (file://C:/Users/jason/Desktop/Deployment/V0 deployment/templates/vehiclehiretemplate-2/.next/dev/static/chunks/0mrq_next_dist_client_13by1s-._.js:2773:21)

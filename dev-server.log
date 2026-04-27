@@ -1,0 +1,16 @@
+
+> vehiclehiretemplate-2@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3002
+- Network:       http://192.168.0.219:3002
+✓ Ready in 701ms
+Creating turbopack project {
+  dir: 'C:\\Users\\jason\\Desktop\\Deployment\\V0 deployment\\templates\\vehiclehiretemplate-2',
+  testMode: true
+}
+
+ GET / 500 in 3.6s (next.js: 3.4s, application-code: 230ms)
+ GET / 500 in 21ms (next.js: 10ms, application-code: 11ms)
+[?25h

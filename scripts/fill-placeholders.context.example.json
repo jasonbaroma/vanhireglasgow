@@ -1,0 +1,21 @@
+{
+  "business_name": "Example Vehicle Hire",
+  "business_type": "self-drive vehicle hire company",
+  "service_area": [
+    "Bristol",
+    "Bath",
+    "Swindon"
+  ],
+  "tone": "clear, trustworthy, local, conversion-focused",
+  "audience": [
+    "families",
+    "business customers",
+    "home movers"
+  ],
+  "usp": [
+    "same-day bookings when available",
+    "friendly local support",
+    "flexible daily and weekly hire"
+  ],
+  "notes": "Keep copy concise and practical. Do not invent pricing or legal claims."
+}
