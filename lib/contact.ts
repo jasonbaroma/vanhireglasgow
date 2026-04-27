@@ -1,2 +1,2 @@
-export const phoneHref = "tel:{{PHONE_NUMBER}}";
-export const phoneDisplay = "{{PHONE_NUMBER}}";
+export const phoneHref = "tel:123 456 7891";
+export const phoneDisplay = "123 456 7891";

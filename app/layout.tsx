@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: '{{META_TITLE}}',
-  description: '{{META_DESCRIPTION}}',
+  title: 'Van Hire Glasgow | Flexible Local Van Rental',
+  description: 'Van hire Glasgow for house moves, deliveries and business jobs, with practical vehicles and straightforward local booking support.',
   generator: 'v0.app',
 }
 
